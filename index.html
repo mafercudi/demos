@@ -487,6 +487,11 @@
       const raw=$('shopPhone').value.trim(); const normalized=raw.replace(/[\s().-]/g,'');
       if(!/^\+?[1-9]\d{7,14}$/.test(normalized)){$('phoneError').textContent='Ingresa un número internacional válido con código de país (8–15 dígitos).';return;}
       customerId=normalized.replace(/^\+/,''); $('offerBanner').hidden=true; $('phoneError').textContent='';
+      fireEvent('welcome_code_requested', {
+        phone: normalized.startsWith('+') ? normalized : '+' + normalized,
+        offer_code: 'DEMO10',
+        interaction: 'welcome_code_form'
+      });
       showToast('Tu código de bienvenida de demo: DEMO10','green');
       const action=pendingAction; pendingAction=null; if(action)action();
     }
