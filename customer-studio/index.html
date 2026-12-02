@@ -5,12 +5,172 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Customer Hub · Lealtad</title>
 <style>
-:root{--ink:#192f33;--muted:#718184;--paper:#f5f6f2;--card:#fff;--line:#e4e9e2;--green:#39735b;--green2:#e5f0e8;--wine:#8f4d59;--gold:#b8873c;--shadow:0 10px 28px rgba(25,47,51,.055);}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:238px;padding:24px 16px;background:#193b38;color:#edf5ef;display:flex;flex-direction:column}.brand{display:flex;gap:11px;align-items:center;padding:0 8px 23px;border-bottom:1px solid #ffffff20}.brand-mark{height:38px;width:38px;border-radius:12px;display:grid;place-items:center;background:#d9eadc;color:#193b38;font-size:18px;font-weight:800}.brand strong{display:block;font-size:16px}.brand small{display:block;color:#b5c8be;font-size:12px}.nav-label{margin:25px 10px 9px;color:#a9c0b4;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.nav button{display:block;width:100%;text-align:left;background:transparent;color:#c6d7cf;border:0;padding:12px;border-radius:9px;margin:4px 0}.nav button:hover,.nav button.active{background:#ffffff1e;color:#fff}.sidebar-bottom{margin-top:auto;border-top:1px solid #ffffff20;padding:16px 8px 0;color:#b5c8be;font-size:12px}.main{margin-left:238px;min-height:100vh;padding:26px clamp(20px,3vw,46px) 48px;max-width:1600px}.topbar,.page-title,.customer-bar,.section-heading,.panel-head,.benefit-head,.wallet-foot,.coupon-top,.actionbar{display:flex;align-items:center;justify-content:space-between;gap:14px}.topbar{margin-bottom:30px}.crumb,.muted{color:var(--muted)}.top-actions,.title-actions,.customer-meta,.action-buttons,.actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.status{border-radius:20px;padding:7px 11px;background:var(--green2);color:#32684d;font-size:12px;font-weight:700}.status.off{background:#f1ece2;color:#79653a}.icon-btn,.button{border:0;border-radius:9px;padding:10px 14px;font-weight:700}.icon-btn{background:#fff;border:1px solid var(--line);color:var(--ink)}.button-primary{background:var(--green);color:#fff}.button-sof
-@media(max-width:1100px){.benefits{grid-template-columns:1fr 1fr}.benefit-card.wallet{grid-column:span 2}.explain{grid-template-columns:1fr}.event-actionbar{grid-template-columns:1fr 1fr}.event-fields{grid-column:1/-1}}
-@media(max-width:720px){.sidebar{position:sticky;top:0;width:auto;height:auto;padding:12px 14px;flex-direction:row;align-items:center;justify-content:space-between;z-index:5}.brand{padding:0;border:0}.brand-mark{height:34px;width:34px}.brand small,.nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:3px}.nav button{width:auto;padding:9px}.nav button span:last-child{display:none}.main{margin-left:0;padding:18px 14px 35px}.topbar{margin-bottom:20px}.page-title{align-items:flex-start;flex-direction:column}.story{padding:12px;gap:8px}.story-label{display:none}.story-step{font-size:11px}.customer-bar{align-items:flex-start;flex-direction:column}.customer-meta{justify-content:flex-start;width:100%}.benefits{grid-template-columns:1fr}.benefit-card.wallet{grid-column:auto}.event-actionbar,.event-fields,.form-grid{grid-template-columns:1fr}.event-fields{grid-column:auto}.wide{grid-column:auto}.event-buttons .button{flex:1}.actionbar{align-items:flex-start;flex-direction:column}.guide-panel{display:block}.title-actions{width:100%}}
+:root{--ink:#192f33;--muted:#718184;--paper:#f5f6f2;--card:#fff;--line:#e4e9e2;--green:#39735b;--green2:#e5f0e8;--wine:#8f4d59;--gold:#b8873c;--shadow:0 10px 28px rgba(25,47,51,.055);}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.shell{min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:238px;padding:24px 16px;background:#193b38;color:#edf5ef;display:flex;flex-direction:column}
+.brand{display:flex;gap:11px;align-items:center;padding:0 8px 23px;border-bottom:1px solid #ffffff20}
+.brand-mark{height:38px;width:38px;border-radius:12px;display:grid;place-items:center;background:#d9eadc;color:#193b38;font-size:18px;font-weight:800}
+.brand strong{display:block;font-size:16px}
+.brand small{display:block;color:#b5c8be;font-size:12px}
+.nav-label{margin:25px 10px 9px;color:#a9c0b4;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.nav button{display:block;width:100%;text-align:left;background:transparent;color:#c6d7cf;border:0;padding:12px;border-radius:9px;margin:4px 0}
+.nav button:hover,.nav button.active{background:#ffffff1e;color:#fff}
+.sidebar-bottom{margin-top:auto;border-top:1px solid #ffffff20;padding:16px 8px 0;color:#b5c8be;font-size:12px}
+.main{margin-left:238px;min-height:100vh;padding:26px clamp(20px,3vw,46px) 48px;max-width:1600px}
+.topbar,.page-title,.customer-bar,.section-heading,.panel-head,.benefit-head,.wallet-foot,.coupon-top,.actionbar{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.topbar{margin-bottom:30px}
+.crumb,.muted{color:var(--muted)}
+.top-actions,.title-actions,.customer-meta,.action-buttons,.actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.status{border-radius:20px;padding:7px 11px;background:var(--green2);color:#32684d;font-size:12px;font-weight:700}
+.status.off{background:#f1ece2;color:#79653a}
+.icon-btn,.button{border:0;border-radius:9px;padding:10px 14px;font-weight:700}
+.icon-btn{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.button-primary{background:var(--green);color:#fff}
+.button-soft{background:#edf2ed;color:#34594b}
+.button-outline{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.button:disabled{opacity:.5;cursor:not-allowed}
+.page-title{align-items:flex-end;margin-bottom:18px}
+.page-title h1{font:500 clamp(29px,3vw,39px)/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.03em;margin:0 0 7px}
+.page-title p{margin:0;color:var(--muted)}
+.story{display:flex;align-items:center;gap:12px;padding:14px 17px;margin-bottom:18px;border:1px solid #e5ebe2;border-radius:13px;background:#fbfcf9;color:#59706b;overflow:auto}
+.story-label{color:#718184;font-size:11px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.story-step{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:650}
+.story-step b{width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#e5f0e8;color:var(--green);font-size:12px}
+.story-arrow{color:#abb8b1}
+.customer-bar,.benefit-card,.activity-panel,.guide-panel,.actionbar{padding:17px 20px;border:1px solid var(--line);border-radius:15px;background:var(--card);box-shadow:var(--shadow);margin:0 0 16px}
+.customer-person{display:flex;align-items:center;gap:13px;min-width:0}
+.avatar{width:49px;height:49px;flex:none;display:grid;place-items:center;border-radius:15px;background:#f2e5db;color:#795b45;font-family:Georgia,serif;font-size:18px;font-weight:700}
+.customer-person h2{margin:0 0 3px;font-size:17px}
+.customer-person p{margin:0;color:var(--muted);font-size:13px}
+.select-wrap{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}
+.select-wrap select,.event-form select,.field input{min-width:145px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:9px 11px}
+.pill{display:inline-flex;align-items:center;border-radius:20px;padding:6px 10px;background:var(--green2);color:#32684d;font-size:12px;font-weight:700}
+.section-heading{margin:24px 0 12px}
+.section-heading h2{margin:0;font-size:18px}
+.section-heading p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.benefits{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:13px}
+.benefit-card{min-width:0;margin:0;padding:19px}
+.benefit-card.wallet{background:linear-gradient(140deg,#f7fbf6,#edf5ed);border-color:#dce9dc}
+.benefit-head{color:var(--muted);font-size:12px;font-weight:750;letter-spacing:.02em}
+.benefit-icon{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:#fff;color:var(--green);font-size:16px}
+.benefit-value{margin-top:14px;font:500 34px Georgia,serif;letter-spacing:-.04em}
+.benefit-sub,.reward-desc{color:var(--muted);font-size:13px}
+.wallet-foot{margin-top:17px;padding-top:12px;border-top:1px solid #dce8dc;color:#537065;font-size:12px}
+.wallet-foot strong{color:var(--green)}
+.reward-name{margin:14px 0 3px;font-size:16px;font-weight:750}
+.progress-line{display:flex;justify-content:space-between;margin:15px 0 7px;color:#596c6e;font-size:12px}
+.progress-track{height:8px;border-radius:10px;background:#edf0eb;overflow:hidden}
+.progress-track span{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,#709d77,#43815d)}
+.reward-note,.expiry{margin-top:10px;color:var(--muted);font-size:12px}
+.coupon-ticket{margin-top:14px;padding:13px 14px;border:1px dashed #e5c9ce;border-radius:11px;background:#fff8f9}
+.coupon-ticket strong{display:block;font-size:16px;color:#6f3944}
+.coupon-ticket small{display:block;margin-top:4px;color:#7e6f71;font-size:12px}
+.coupon-code{display:inline-block;margin-top:10px;padding:5px 8px;border-radius:5px;background:#f4e7e9;color:#804956;font-size:11px;font-weight:800;letter-spacing:.08em}
+.actionbar{margin-top:16px}
+.event-actionbar{display:grid;grid-template-columns:minmax(165px,.7fr) minmax(220px,1fr) minmax(250px,1.2fr);align-items:start;gap:18px}
+.actionbar-label{font-size:15px;font-weight:750}
+.actionbar-label small{display:block;margin-top:4px;color:var(--muted);font-size:12px;font-weight:450}
+.event-form label,.modal label,.field label{display:block;margin:8px 0 5px;font-size:13px;font-weight:700}
+.event-form select{width:100%}
+.event-detail,.lookup-status,.connection-status{display:block;margin-top:7px;color:var(--muted);font-size:12px;line-height:1.45}
+.event-detail.ready{color:var(--green)}
+.event-detail.missing{color:var(--wine)}
+.event-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.event-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.event-buttons .button{font-size:12px}
+.event-preview{max-height:300px;margin:10px 0;background:#203331;color:#e7f1e8;padding:15px;border-radius:9px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.explain{display:grid;grid-template-columns:1.5fr .8fr;gap:13px;margin-top:18px}
+.activity-panel,.guide-panel{margin:0;padding:18px 20px}
+.panel-head{margin-bottom:12px}
+.panel-head h2{margin:0;font-size:16px}
+.panel-head p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.activity-list{display:grid}
+.activity-row{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:start;padding:11px 0;border-top:1px solid #eef0ec}
+.activity-row:first-child{border-top:0}
+.activity-dot{width:26px;height:26px;display:grid;place-items:center;border-radius:9px;background:#eff4ef;color:var(--green)}
+.activity-text strong{display:block;font-size:13px}
+.activity-text small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.activity-amount{color:var(--green);font-size:12px;font-weight:750}
+.guide-panel{background:#193b38;color:#eff6f0;border-color:#193b38}
+.guide-panel h2{margin:0;font:500 21px Georgia,serif}
+.guide-panel>p{margin:5px 0 15px;color:#bed0c5;font-size:12px}
+.guide-step{display:grid;grid-template-columns:26px 1fr;gap:9px;margin:12px 0}
+.guide-num{width:24px;height:24px;display:grid;place-items:center;border:1px solid #ffffff40;border-radius:50%;color:#c6deca;font-size:11px}
+.guide-step strong{display:block;font-size:12px}
+.guide-step small{display:block;margin-top:3px;color:#bed0c5;font-size:11px}
+.presenter-tip{margin-top:15px;padding:11px;border-radius:9px;background:#ffffff18;color:#e7f2e8;font-size:12px}
+.footer-note{text-align:center;color:#8c9996;font-size:11px;margin:19px 0}
+.toast{position:fixed;right:22px;bottom:20px;z-index:20;max-width:min(400px,calc(100vw - 32px));padding:12px 16px;border-radius:11px;background:#193b38;color:#fff;box-shadow:0 12px 34px #193b3833;opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}
+.toast.show{opacity:1;transform:translateY(0)}
+dialog.modal{width:min(560px,calc(100vw - 24px));border:1px solid var(--line);border-radius:16px;padding:24px;color:var(--ink);box-shadow:0 24px 70px #1221223d}
+dialog.modal::backdrop{background:#1221227a;backdrop-filter:blur(2px)}
+.modal h2{margin:0 0 6px;font:500 25px Georgia,serif}
+.modal p{margin:0 0 16px;color:var(--muted);font-size:13px}
+.modal input{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:8px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.wide{grid-column:1/-1}
+.lookup-box{margin-top:14px;padding:13px;border:1px solid #e6ece5;border-radius:11px;background:#f8faf7}
+.lookup-box .button{margin-top:9px}
+.modal .actions{justify-content:flex-end;margin-top:18px}
+.mobile-menu{display:none}
 
-.settings-dialog{width:min(760px,calc(100vw - 28px));max-width:760px;max-height:90vh;overflow:auto;padding:24px;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 80px rgba(25,47,51,.18)}.settings-dialog::backdrop{background:rgba(25,47,51,.32)}.settings-section{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.settings-section h3{font-size:16px;margin:0 0 6px}.settings-section>p{margin:0 0 12px;color:var(--muted)}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.settings-grid .wide{grid-column:1/-1}.settings-help{display:block;color:var(--muted);font-size:13px;margin:7px 0}.settings-status{display:block;min-height:22px;color:var(--muted);font-size:13px;margin-top:8px}.settings-status.ready{color:var(--green)}.settings-status.error{color:#9b3340}.settings-actions{justify-content:flex-end}
-@media(max-width:720px){.settings-dialog{padding:18px}.settings-grid{grid-template-columns:1fr}.settings-grid .wide{grid-column:auto}}
+@media(max-width:1100px){.benefits{grid-template-columns:1fr 1fr}
+.benefit-card.wallet{grid-column:span 2}
+.explain{grid-template-columns:1fr}
+.event-actionbar{grid-template-columns:1fr 1fr}
+.event-fields{grid-column:1/-1}
+}
+
+@media(max-width:720px){.sidebar{position:sticky;top:0;width:auto;height:auto;padding:12px 14px;flex-direction:row;align-items:center;justify-content:space-between;z-index:5}
+.brand{padding:0;border:0}
+.brand-mark{height:34px;width:34px}
+.brand small,.nav-label,.sidebar-bottom{display:none}
+.nav{display:flex;gap:3px}
+.nav button{width:auto;padding:9px}
+.nav button span:last-child{display:none}
+.main{margin-left:0;padding:18px 14px 35px}
+.topbar{margin-bottom:20px}
+.page-title{align-items:flex-start;flex-direction:column}
+.story{padding:12px;gap:8px}
+.story-label{display:none}
+.story-step{font-size:11px}
+.customer-bar{align-items:flex-start;flex-direction:column}
+.customer-meta{justify-content:flex-start;width:100%}
+.benefits{grid-template-columns:1fr}
+.benefit-card.wallet{grid-column:auto}
+.event-actionbar,.event-fields,.form-grid{grid-template-columns:1fr}
+.event-fields{grid-column:auto}
+.wide{grid-column:auto}
+.event-buttons .button{flex:1}
+.actionbar{align-items:flex-start;flex-direction:column}
+.guide-panel{display:block}
+.title-actions{width:100%}
+}
+
+
+
+dialog.modal.settings-dialog{width:min(780px,calc(100vw - 28px));max-width:780px;max-height:90vh;overflow:auto;padding:26px;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 80px rgba(25,47,51,.18)}
+dialog.modal.settings-dialog::backdrop{background:rgba(25,47,51,.32)}
+.settings-section{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
+.settings-section h3{font:700 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 8px}
+.settings-section>p{margin:0 0 14px;color:var(--muted)}
+.settings-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 16px}
+.settings-grid>div{min-width:0}
+.settings-grid .wide{grid-column:1/-1}
+.settings-dialog input,.settings-dialog select{display:block;width:100%;min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.settings-dialog label{display:block;margin:0 0 5px;font-size:13px;font-weight:650;color:var(--ink)}
+.settings-help{display:block;margin:9px 0 0;color:var(--muted);font-size:12px;line-height:1.45}
+.settings-status{display:block;min-height:0;margin-top:8px;color:var(--muted);font-size:12px}
+.settings-status:empty{display:none}
+.settings-status.ready{color:var(--green)}
+.settings-status.error{color:#9b3340}
+.settings-section .actions{margin-top:14px}
+.settings-section .settings-actions{justify-content:flex-end}
+@media(max-width:720px){dialog.modal.settings-dialog{padding:18px}.settings-grid{grid-template-columns:1fr}.settings-grid .wide{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -49,12 +209,14 @@ function eventFields(){const type=$("eventSelect").value,c=customer(),fields={ev
 async function previewEvent(){if(!state.connected)throw Error("Conecta Customer Hub para previsualizar eventos.");const result=await api("previewEvent",eventFields(),true);$("eventPreview").hidden=false;$("eventPreview").textContent=JSON.stringify(result,null,2);return result}
 async function sendEvent(){const fields=eventFields(),preview=await api("previewEvent",fields,true);$("eventPreview").hidden=false;$("eventPreview").textContent=JSON.stringify(preview,null,2);const cfg=eventConfig(fields.event_type),destination=preview.phone||model().phone||"el cliente seleccionado",name=cfg&&cfg.event_name||fields.event_type;if(!window.confirm("Enviar "+name+" al teléfono "+destination+"? El evento llegará al callback configurado."))return;const result=await api("triggerEvent",fields,true),accepted=!!result.accepted;$("eventPreview").textContent=JSON.stringify(result,null,2);state.activities.unshift({icon:"↗",title:"Notificación: "+eventLabel(fields.event_type),detail:new Date().toLocaleString("es-MX")+" · "+destination,amount:accepted?"Callback aceptó":"Callback rechazó"});state.activities=state.activities.slice(0,6);render();toast(accepted?"Callback aceptó el evento; no confirma la entrega de WhatsApp.":"El callback rechazó el evento.")}
 
+
 function configuredEvents(){const list=EVENTS.slice();(state.eventConfigs||[]).forEach(function(cfg){const type=normalizeEvent(cfg&&cfg.event_type);if(type&&!list.some(function(x){return normalizeEvent(x.type)===type}))list.push({type:type,label:cfg.label||type.replace(/_/g," ")})});return list}
 function refreshEventOptions(preferred){const list=configuredEvents(),markup=list.map(function(x){return '<option value="'+safe(x.type)+'">'+safe(x.label)+'</option>'}).join(""),main=$("eventSelect"),config=$("callbackEventType"),mainChoice=preferred||state.eventType||main.value;main.innerHTML=markup;main.value=list.some(function(x){return x.type===mainChoice})?mainChoice:(list[0]&&list[0].type)||"";state.eventType=main.value;const callbackChoice=preferred||config.value||state.eventType;config.innerHTML=markup;config.value=list.some(function(x){return x.type===callbackChoice})?callbackChoice:state.eventType;updateCallbackForm()}
 function updateCallbackForm(){const type=$("callbackEventType").value||state.eventType||"",cfg=eventConfig(type);$("callbackEventName").value=cfg&&cfg.event_name||type;$("callbackUrl").value=cfg&&cfg.url||"";$("callbackHeader").value=cfg&&cfg.header||"Authorization";$("callbackSecret").value="";$("callbackTokenStatus").textContent=cfg&&cfg.has_token?"Hay un token guardado en Apps Script. Deja el campo vacío para conservarlo o escribe uno nuevo para reemplazarlo.":"No hay token guardado para este evento. Si el callback requiere autenticación, escríbelo aquí.";$("callbackStatus").textContent="";$("callbackStatus").className="settings-status"}
 async function refreshCallbackConfigs(){if(!state.connected)throw Error("Conecta Customer Hub antes de cargar los callbacks.");const type=$("callbackEventType").value||state.eventType,configs=await api("getEventConfigs",{},true);if(!Array.isArray(configs))throw Error("La API no devolvió una lista de callbacks.");state.eventConfigs=configs;refreshEventOptions(type);updateEventControls();$("callbackStatus").textContent="Callbacks actualizados desde Apps Script.";$("callbackStatus").className="settings-status ready"}
 async function saveCallbackConfig(){if(!state.connected)throw Error("Conecta Customer Hub antes de guardar un callback.");const type=normalizeEvent($("callbackEventType").value),eventName=$("callbackEventName").value.trim().replace(/\./g,"_"),url=$("callbackUrl").value.trim(),header=$("callbackHeader").value.trim()||"Authorization",secret=$("callbackSecret").value;if(!type)throw Error("Selecciona un evento.");if(!eventName)throw Error("Escribe el Event Name de Gupshup.");if(!url)throw Error("Escribe la Callback URL.");try{const parsed=new URL(url);if(parsed.protocol!=="https:"&&parsed.protocol!=="http:")throw Error("scheme")}catch(e){throw Error("Escribe una Callback URL válida que empiece con https://.")}await api("saveEventConfig",{event_type:type,event_name:eventName,url:url,header:header,secret:secret},true);const configs=await api("getEventConfigs",{},true);state.eventConfigs=Array.isArray(configs)?configs:[];refreshEventOptions(type);state.eventType=type;$("eventSelect").value=type;updateEventControls();const saved=eventConfig(type);$("callbackStatus").textContent=saved&&saved.has_token?"Callback guardado. El token quedó almacenado en Apps Script.":"Callback guardado.";$("callbackStatus").className="settings-status ready";toast("Callback guardado.")}
 function openSettings(){ $("adminToken").value=state.admin;$("connectionStatus").textContent=state.connected?"CRM conectado. El admin token está guardado en este navegador.":"El token se guarda localmente como uds_admin.";refreshEventOptions(state.eventType);$("callbackStatus").textContent=state.connected?"Selecciona un evento para ver su configuración.":"Conecta Customer Hub para cargar las configuraciones existentes.";$("settingsDialog").showModal()}
+
 
 function openProfile(){const c=model();$("editFirstName").value=c.first_name||"";$("editLastName").value=c.last_name||"";$("editPhone").value=c.phone==="Sin teléfono"?"":c.phone||"";$("saveProfileBtn").disabled=!state.connected;$("lookupStatus").textContent=state.connected?"La búsqueda solo llena este formulario; guarda para actualizar el Hub.":"Conecta Customer Hub para guardar el perfil.";$("profileDialog").showModal()}
 async function lookupLead(){const number=$("editPhone").value.trim();if(!number)throw Error("Escribe un teléfono para buscarlo en Captura de leads.");$("lookupStatus").textContent="Buscando por teléfono…";const response=await fetch(LEAD_LOOKUP_ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=UTF-8"},body:JSON.stringify({action:"lookup",number:number}),redirect:"follow",credentials:"omit"});const raw=await response.text();let result;try{result=JSON.parse(raw)}catch(e){throw Error("Captura de leads no devolvió JSON. HTTP "+response.status)}if(!result.found||!result.profile)throw Error(result.message||"No encontré un lead con ese teléfono.");$("editFirstName").value=result.profile.name||"";$("editLastName").value=result.profile.last_name||"";$("editPhone").value=result.profile.source_number||result.profile.number||number;$("lookupStatus").textContent="Lead encontrado. Revisa los datos y pulsa Guardar en Customer Hub.";toast("Datos del lead cargados en el formulario.")}
@@ -64,4 +226,6 @@ $("customerSelect").addEventListener("change",function(e){state.selected=e.targe
 </script>
 </body>
 </html>
+
+
 
